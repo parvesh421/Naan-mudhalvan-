@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>My Portfolio</h1>
+      <div class="hero">
+        <p class="greeting">Hello</p>
+        <p class="mela">Mela</p>
+        <p class="oneline">I am <strong>Mohamed Parvash M</strong> — a quick intro line goes here.</p>
+        <a href="#projects" class="view-work">View my work</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about">
+        <img class="profile-pic" src="https://ibb.co/6JbpZzWw" alt="Profile Photo">
+        <p>I am an Artificial Intelligence and Machine Learning student.<br>
+        Passionate about building intelligent systems and data-driven solutions.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="proj-card">
+          <h3>Project 1 — Online Voting System</h3>
+          <p>Secure and user-friendly voting system with authentication and vote tallying.</p>
+        </article>
+        <article class="proj-card">
+          <h3>Project 2 — My Portfolio</h3>
+          <p>This website (portfolio) showcasing projects, skills and contact info.</p>
+        </article>
+        <article class="proj-card">
+          <h3>Project 3 — Stress Management Sensor</h3>
+          <p>IoT-based sensor that monitors physiological signals and provides stress insights.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <form class="contact-form" id="contactForm">
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" value="Mohamed parvash M" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" value="24bsai139mohamedparvashm@skacas.ac.in" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" value="+91 90929 43360" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message..."></textarea>
+        </div>
+        <button class="send" type="submit">Send</button>
+        <p id="feedback" style="margin-top:10px;color:green;display:none;font-weight:600">Message sent — thank you!</p>
+      </form>
+    </section>
+
+    <footer>
+      Built with HTML • CSS • JavaScript
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
